@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# Runs the unit tests on made-up rows and small county lists built in memory.
+# Offline, standard library only, no file writes.
+set -euo pipefail
+cd "$(dirname "$0")"
+python3 -B -m unittest discover -s tests -t . -v
